@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>ShopKeeper Pro - Payment Management System</title>
+    <title>Nexora PayTrack - Payment Management System</title>
     <style>
         * {
             margin: 0;
@@ -988,7 +988,7 @@
             <div class="logo">
                 <div class="logo-icon">💰</div>
                 <div class="logo-text">
-                    <h1>ShopKeeper Pro</h1>
+                    <h1>Nexora PayTrack</h1>
                     <p>Payment Management System</p>
                 </div>
             </div>
@@ -1868,7 +1868,7 @@
             const customer = currentStatementCustomer;
             const balance = customer.balance || 0;
             
-            const message = `*ShopKeeper Pro - Payment Update*\n\n` +
+            const message = `*Nexora PayTrack - Payment Update*\n\n` +
                 `Dear ${customer.name},\n\n` +
                 `Your current outstanding balance is: *${formatCurrency(balance)}*\n\n` +
                 `Please find your detailed statement attached or visit us for more information.\n\n` +
@@ -1890,9 +1890,9 @@
         function exportToExcel() {
             const wb = XLSX.utils.book_new();
             wb.Props = {
-                Title: "ShopKeeper Pro Data",
+                Title: "Nexora PayTrack Data",
                 Subject: "Customer and Transaction Data",
-                Author: "ShopKeeper Pro",
+                Author: "Nexora PayTrack",
                 CreatedDate: new Date()
             };
 
@@ -1972,7 +1972,7 @@
             const url = URL.createObjectURL(blob);
             const a = document.createElement("a");
             a.href = url;
-            a.download = `ShopKeeper_Data_${new Date().toISOString().split('T')[0]}.xlsx`;
+            a.download = `NexoraPayTrack_Data_${new Date().toISOString().split('T')[0]}.xlsx`;
             document.body.appendChild(a);
             a.click();
             document.body.removeChild(a);
